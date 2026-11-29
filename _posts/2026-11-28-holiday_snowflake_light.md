@@ -10,7 +10,7 @@ tags: [Projects]
 Our old snowflake holiday light died last year.
 It was made of incandescent rope light all held together with dozens of tiewraps.
 One length of rope light no longer would light up.
-I don't know if i could even buy any old-style rope light.
+I don't know if I could even buy any old-style rope light.
 Disassembling all those tiewraps looked infeasible.
 There was no way to fix it, except building a new one.
 
