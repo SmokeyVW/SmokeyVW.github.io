@@ -50,4 +50,5 @@ The cut-out is to see and align to those marks.
 Each grid square is 1 x 1 inches.
 ![flake arm template](/assets/img/posts/holiday_snowflake_light/flake5.jpg)
 
-I'll post an update when this is complete.
+* The final fully-cut light mask.
+![final_light_mask](/assets/img/posts/holiday_snowflake_light/flake6.jpg)
